@@ -1,0 +1,15 @@
+Feature,Pearson Correlation
+zenith,-0.6499909343965522
+angle_of_incidence,-0.6465370868536655
+relative_humidity_2_m_above_gnd,-0.33678296205942926
+total_cloud_cover_sfc,-0.3343383392507066
+low_cloud_cover_low_cld_lay,-0.2880663006079143
+medium_cloud_cover_mid_cld_lay,-0.2278339297150462
+high_cloud_cover_high_cld_lay,-0.14772292150121963
+total_precipitation_sfc,-0.11844177727579336
+wind_speed_10_m_above_gnd,-0.08304341611856332
+wind_direction_10_m_above_gnd,-0.0732567054108789
+azimuth,-0.061183862892542226
+mean_sea_level_pressure_MSL,0.15055120496548313
+temperature_2_m_above_gnd,0.21727972736387682
+shortwave_radiation_backwards_sfc,0.5561480473002729
