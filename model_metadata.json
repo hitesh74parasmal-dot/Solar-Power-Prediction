@@ -1,0 +1,31 @@
+{
+    "dataset_file": "spg.csv",
+    "target_column": "generated_power_kw",
+    "feature_columns": [
+        "temperature_2_m_above_gnd",
+        "relative_humidity_2_m_above_gnd",
+        "mean_sea_level_pressure_MSL",
+        "total_precipitation_sfc",
+        "total_cloud_cover_sfc",
+        "high_cloud_cover_high_cld_lay",
+        "medium_cloud_cover_mid_cld_lay",
+        "low_cloud_cover_low_cld_lay",
+        "shortwave_radiation_backwards_sfc",
+        "wind_speed_10_m_above_gnd",
+        "wind_direction_10_m_above_gnd",
+        "angle_of_incidence",
+        "zenith",
+        "azimuth"
+    ],
+    "number_of_features": 14,
+    "number_of_rows": 4213,
+    "development_rows": 3370,
+    "test_rows": 843,
+    "test_fraction": 0.2,
+    "cross_validation": "Expanding-window TimeSeriesSplit",
+    "cross_validation_folds": 4,
+    "best_model_name": "Extra Trees Regression",
+    "has_explicit_timestamp": false,
+    "forecast_horizon_minutes": null,
+    "note": "Weather-feature-based solar power regression. The CSV has no timestamp column, so no specific future-time forecast horizon is claimed."
+}
